@@ -1,0 +1,23 @@
+{
+  "type": "patient",
+  "data": {
+    "id-system": "urn:example:mrn",
+    "id-value": "12345",
+    "first-name": "John",
+    "last-name": "Doe",
+    "gender": "male",
+    "birth-date": "1970-01-01",
+    "contact": {
+      "phone": "555-555-5555",
+      "email": "john.doe@example.com"
+    },
+    "address": {
+      "street": "123 Main St",
+      "city": "Anytown",
+      "state": "CA",
+      "zip": "12345",
+      "country": "USA"
+    },
+    "language": "en"
+  }
+}
